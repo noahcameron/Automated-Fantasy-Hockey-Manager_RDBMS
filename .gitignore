@@ -1,0 +1,37 @@
+# =========================
+# Secrets / credentials
+# =========================
+
+# Database config (contains passwords)
+database.ini
+
+# Gmail / email secrets file
+gmailInfo.py
+
+# API / service keys
+fantasyService.json
+oauth2.json
+token.json
+
+# Optional: if OAuth or tokens regenerate automatically
+*.token.json
+
+# =========================
+# Environment files (if you ever use them)
+# =========================
+.env
+.env.*
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
